@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MVP 2.0 PantryAI",
+  "description": "A smart kitchen inventory manager that uses AI to identify products via camera. for github",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
